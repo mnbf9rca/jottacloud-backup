@@ -3,7 +3,7 @@
 FROM alpine:3.25.1 AS builder
 
 # Define versions for reproducible builds (checksums fetched dynamically)
-ARG RCLONE_VERSION=1.76.0
+ARG RCLONE_VERSION=1.76.1
 ARG KOPIA_VERSION=0.23.1
 
 WORKDIR /tmp
